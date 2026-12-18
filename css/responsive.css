@@ -1,0 +1,124 @@
+/* =========================================================
+   EL BERRINCHE · Responsive (móvil primero → tablet → escritorio)
+   ========================================================= */
+
+/* ---------- ≥ 600px ---------- */
+@media (min-width: 600px) {
+  .header-wa span { display: inline; }
+  .header-wa.btn--sm { width: auto; padding: .55em 1.1em; }
+
+  .carta-switch { grid-template-columns: 1fr 1fr; }
+  .carta-switch__desc { display: block; }
+  .cat__lista { grid-template-columns: 1fr 1fr; }
+
+  .mosaico { grid-template-columns: repeat(3, 1fr); grid-auto-rows: 200px; }
+  .m1 { grid-row: span 2; grid-column: span 1; }
+  .m4 { grid-row: span 2; }
+  .m7 { grid-column: span 1; }
+
+  .redes__grid { grid-template-columns: repeat(3, 1fr); }
+  .red { grid-template-columns: 1fr auto; grid-template-rows: auto auto auto; row-gap: .3rem; min-height: 210px; align-content: space-between; }
+  .red__ico { grid-row: auto; margin-bottom: 1.6rem; }
+  .red__flecha { grid-row: 1; grid-column: 2; align-self: start; }
+  .red__nombre, .red__user { grid-column: 1 / -1; }
+
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+  .plato--fila .plato__wa span { display: none; }
+  .wa-flotante__txt { display: inline; }
+}
+
+/* ---------- ≥ 760px ---------- */
+@media (min-width: 760px) {
+  .sec-head--split { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; }
+  .sec-head--split .sec-lead { margin-top: 0; text-align: right; }
+
+  .promos__grid { grid-template-columns: repeat(6, 1fr); }
+  .promo--1 { grid-column: span 4; min-height: 520px; }
+  .promo--2 { grid-column: span 2; }
+  .promo--3, .promo--4 { grid-column: span 3; min-height: 380px; }
+  .promo--1 .promo__cuerpo { padding: 2.4rem; }
+
+  /* Destacados: fila 1 pulpo (ancho) + alitas; fila 2 tres piezas */
+  .dest-grid { grid-template-columns: repeat(6, 1fr); }
+  .dest--pulpo { grid-column: span 4; display: grid; grid-template-columns: .85fr 1fr; }
+  .dest--pulpo .dest__media { aspect-ratio: auto; height: 100%; min-height: 340px; }
+  .dest--pulpo .dest__info { align-content: center; padding: 2rem; }
+  .dest--alitas { grid-column: span 2; display: flex; flex-direction: column; }
+  .dest--alitas .dest__media { flex: 1; aspect-ratio: auto; min-height: 220px; }
+  .dest--tipo, .dest--ceviche, .dest--pato { grid-column: span 2; }
+
+  /* Categorías con 1-2 fotos: foto a la izquierda, lista a la derecha */
+  .cat--f1 .cat__body, .cat--f2 .cat__body { grid-template-columns: minmax(300px, 5fr) 7fr; gap: 2.5rem; align-items: start; }
+  .cat--f1 .cat__fotos, .cat--f2 .cat__fotos { grid-template-columns: 1fr; }
+  .cat--f1 .cat__lista, .cat--f2 .cat__lista { grid-template-columns: 1fr; }
+  .cat--f1 .plato--foto, .cat--f2 .plato--foto { grid-template-columns: 44% 1fr; grid-template-rows: none; }
+  .cat--f1 .plato__media, .cat--f2 .plato__media { aspect-ratio: auto; height: 100%; min-height: 200px; }
+  .cat--f1 .plato__info, .cat--f2 .plato__info { padding: 1.2rem; align-content: center; }
+
+  .sede-panel { grid-template-columns: 1fr 1.2fr; }
+  .sede-panel__mapa { min-height: 100%; }
+  .sede-panel__info { padding: 2.4rem; }
+}
+
+/* ---------- ≥ 980px (escritorio) ---------- */
+@media (min-width: 980px) {
+  :root { --header-h: 80px; }
+
+  .burger { display: none; }
+  .nav {
+    position: static; inset: auto; clip-path: none; visibility: visible; background: none; padding: 0;
+    flex-direction: row; align-items: center; gap: 1.6rem; transition: none;
+  }
+  .nav ul { display: flex; gap: .2rem; }
+  .nav ul a {
+    opacity: 1; transform: none; font-family: var(--f-texto); font-weight: 600; text-transform: none;
+    font-size: .95rem; line-height: 1; padding: .7rem .85rem; border-radius: 999px; position: relative;
+  }
+  .nav ul a::after {
+    content: ''; position: absolute; left: .85rem; right: .85rem; bottom: .35rem; height: 2px; background: var(--cian);
+    transform: scaleX(0); transform-origin: left; transition: transform .4s var(--ease);
+  }
+  .nav ul a:hover::after, .nav ul a[aria-current]::after { transform: scaleX(1); }
+  .nav ul a:hover, .nav ul a[aria-current] { color: var(--luna); }
+  .nav__redes { display: none; }
+  .marca { margin-right: 0; }
+  .site-header__in { justify-content: space-between; }
+
+  .hero__grid { grid-template-columns: 1.05fr 1fr; gap: 3rem; padding-top: 2rem; }
+  .hero__collage { height: min(640px, 72vh); }
+  .hero__luna { right: -8%; top: -6%; width: 820px; }
+  .hero__wordmark { font-size: 19vw; margin-top: -3vw; }
+
+  .cat__lista { column-gap: 4rem; }
+  .cat__fotos { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+
+  .nosotros__grid { grid-template-columns: .9fr 1.1fr; gap: 5rem; }
+
+  .mosaico { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 230px; }
+  .m1 { grid-column: span 2; grid-row: span 2; }
+  .m4 { grid-row: span 2; }
+  .m5 { grid-row: span 2; }
+
+  .sedes__layout { grid-template-columns: 320px 1fr; align-items: stretch; }
+  .sedes__tabs { grid-template-columns: 1fr; align-content: start; }
+  .sede-tab { padding: 1.6rem; }
+  .sede-tab__num { font-size: 4rem; }
+  .sede-tab__nom { font-size: 1.7rem; }
+  .sede-panel { min-height: 460px; }
+
+  .footer { padding-bottom: 4rem; }
+  .footer__grid { grid-template-columns: 1.3fr 1.2fr 1fr .8fr; }
+  .footer__base { display: flex; justify-content: space-between; }
+}
+
+/* ---------- ≥ 1280px ---------- */
+@media (min-width: 1280px) {
+  .hero__titulo { font-size: 9.4rem; }
+  .cat__lista { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- Pantallas bajas (móvil horizontal) ---------- */
+@media (max-height: 520px) and (orientation: landscape) {
+  .hero { min-height: auto; }
+  .nav ul a { font-size: 1.8rem; }
+}

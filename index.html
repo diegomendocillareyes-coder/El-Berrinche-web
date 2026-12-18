@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>El Berrinche Restaurante · Cevichería, alitas y coctelería en La Esperanza, Trujillo</title>
+  <meta name="description" content="El Berrinche, restaurante en La Esperanza (Trujillo). Carta blanca de 10 a. m. a 4 p. m. con ceviches, chicharrones y platos criollos; carta general desde las 4 p. m. con alitas, platos a la carta y cócteles. Dos sedes. Consultas por WhatsApp.">
+  <meta name="theme-color" content="#07090b">
+  <meta name="geo.region" content="PE-LAL">
+  <meta name="geo.placename" content="La Esperanza, Trujillo">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="El Berrinche Restaurante">
+  <meta property="og:title" content="El Berrinche · Antojos que hacen berrinche">
+  <meta property="og:description" content="Cevichería y platos criollos de día; alitas, platos a la carta y coctelería de noche. Dos sedes en La Esperanza, Trujillo.">
+  <meta property="og:image" content="assets/img/logo/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/logo/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/logo/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/logo/apple-touch-icon.png">
+
+  <!-- Tipografías: Saira Condensed (titulares, eco del logotipo y de las cartas),
+       Barlow (texto) e Instrument Serif (acentos editoriales) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Saira+Condensed:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/img/galeria/papas-salsa-blanca.webp">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/animaciones.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Datos estructurados: solo información verificada (sin coordenadas, horarios por sede ni valoraciones) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "El Berrinche Restaurante",
+    "image": "assets/img/logo/og-image.jpg",
+    "logo": "assets/img/logo/berrinche-logo.webp",
+    "telephone": "+51 981 157 142",
+    "servesCuisine": ["Peruana", "Marina", "Criolla", "Coctelería"],
+    "priceRange": "S/ 6 – S/ 56",
+    "acceptsReservations": false,
+    "sameAs": [
+      "https://web.facebook.com/profile.php?id=100064388305691",
+      "https://www.instagram.com/berrinche.restaurant/",
+      "https://www.tiktok.com/@berrinche.restaurante"
+    ],
+    "department": [
+      {
+        "@type": "Restaurant",
+        "name": "El Berrinche · Sede Natividad",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Natividad 101 con Av. Egipto (frente al Mass)",
+          "addressLocality": "La Esperanza",
+          "addressRegion": "La Libertad",
+          "addressCountry": "PE"
+        },
+        "hasMap": "https://maps.app.goo.gl/nhwBdEwY6krQj1zv5"
+      },
+      {
+        "@type": "Restaurant",
+        "name": "El Berrinche · Sede La Esperanza",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "La Esperanza",
+          "addressRegion": "La Libertad",
+          "postalCode": "13013",
+          "addressCountry": "PE"
+        },
+        "hasMap": "https://maps.app.goo.gl/HLvYiNMPYcGGayMP9"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===== Iconos (sprite SVG local) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.2-.2-.4-.3z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3h-3.1v12.3a2.7 2.7 0 1 1-2.7-2.7c.3 0 .5 0 .8.1V9.5a5.9 5.9 0 1 0 5 5.8V9a7.6 7.6 0 0 0 4.4 1.4V7.3A4.5 4.5 0 0 1 16.6 3z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8-8-2z"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></symbol>
+  </svg>
+
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="site-header__in">
+      <a class="marca" href="#inicio" aria-label="El Berrinche, ir al inicio">
+        <img src="assets/img/logo/berrinche-logo.webp" alt="" width="44" height="44">
+        <span class="marca__txt">Berrinche<small>Restaurante</small></span>
+      </a>
+      <nav id="menu-principal" class="nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#promociones">Promociones</a></li>
+          <li><a href="#carta">Nuestra carta</a></li>
+          <li><a href="#sedes">Nuestras sedes</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="nav__redes">
+          <a data-red="instagram" aria-label="Instagram"><svg class="ico"><use href="#i-instagram"></use></svg></a>
+          <a data-red="facebook" aria-label="Facebook"><svg class="ico"><use href="#i-facebook"></use></svg></a>
+          <a data-red="tiktok" aria-label="TikTok"><svg class="ico"><use href="#i-tiktok"></use></svg></a>
+        </div>
+      </nav>
+      <a class="btn btn--wa btn--sm header-wa" data-wa="general">
+        <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg><span>WhatsApp</span>
+      </a>
+      <button class="burger" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__luna" data-depth="-18" aria-hidden="true">
+        <img src="assets/img/logo/berrinche-logo.webp" alt="" width="512" height="512">
+      </div>
+      <div class="hero__grano" aria-hidden="true"></div>
+
+      <div class="hero__grid">
+        <div class="hero__texto">
+          <p class="hero__lugar"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg> La Esperanza · Trujillo · Dos sedes</p>
+          <h1 id="hero-titulo" class="hero__titulo">
+            <span class="hero__linea">Antojos</span>
+            <span class="hero__linea">que hacen</span>
+            <span class="hero__linea hero__linea--serif">berrinche.</span>
+          </h1>
+          <p class="hero__desc">De día, ceviches, chicharrones y platos criollos. Desde las 4 p. m., alitas en seis sabores, platos a la carta y cócteles de autor con show.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primario" href="#carta">Explora nuestra carta <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn--wa" data-wa="general"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Escríbenos por WhatsApp</a>
+          </div>
+          <p class="hero__hoy"><span class="punto" aria-hidden="true"></span><span data-carta-hoy>Carta disponible ahora</span></p>
+        </div>
+
+        <div class="hero__collage" aria-label="Platos y bebidas de El Berrinche">
+          <figure class="foto foto--a" data-depth="10">
+            <img src="assets/img/galeria/papas-salsa-blanca.webp" alt="Plato con papas fritas y salsa blanca servido en el salón de El Berrinche" width="571" height="741" fetchpriority="high">
+          </figure>
+          <figure class="foto foto--b" data-depth="22">
+            <img src="assets/img/galeria/alitas-cuatro-sabores.webp" alt="Alitas en cuatro sabores con papas fritas" width="623" height="761">
+          </figure>
+          <figure class="foto foto--c" data-depth="30">
+            <img src="assets/img/galeria/margarita-azul-salon.webp" alt="Cóctel azul frente al letrero luminoso de Berrinche" width="547" height="792">
+          </figure>
+          <span class="sello" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><defs><path id="circulo" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#circulo">DE DÍA · DE NOCHE · DE DÍA · DE NOCHE ·</textPath></text></svg>
+            <svg class="ico" viewBox="0 0 24 24"><use href="#i-moon"></use></svg>
+          </span>
+        </div>
+      </div>
+
+      <div class="hero__wordmark" aria-hidden="true">BERRINCHE</div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Ceviches</span><span>Chicharrones</span><span>Alitas</span><span>Sudados</span><span>Cócteles de autor</span><span>Platos criollos</span><span>Pastas</span><span>Sangrías</span>
+          <span>Ceviches</span><span>Chicharrones</span><span>Alitas</span><span>Sudados</span><span>Cócteles de autor</span><span>Platos criollos</span><span>Pastas</span><span>Sangrías</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROMOCIONES ===================== -->
+    <section class="promos" id="promociones" aria-labelledby="promos-titulo">
+      <div class="contenedor">
+        <header class="sec-head sec-head--split reveal">
+          <div>
+            <p class="eyebrow">Promociones y combos</p>
+            <h2 id="promos-titulo" class="sec-titulo">Más sabor,<br><em>mejor precio.</em></h2>
+          </div>
+          <p class="sec-lead">Promociones publicadas en las cartas oficiales. Condiciones y disponibilidad pueden variar por sede: confírmalas por WhatsApp antes de ir.</p>
+        </header>
+        <div class="promos__grid" data-promos></div>
+      </div>
+    </section>
+
+    <!-- ===================== CARTA ===================== -->
+    <section class="carta" id="carta" data-carta="blanca" aria-labelledby="carta-titulo">
+      <div class="carta__fondo" aria-hidden="true"></div>
+      <div class="contenedor">
+        <header class="sec-head carta__head reveal">
+          <p class="eyebrow">Nuestra carta</p>
+          <h2 id="carta-titulo" class="sec-titulo">Dos cartas,<br><em>un solo antojo.</em></h2>
+          <p class="carta__reloj"><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg><span data-carta-reloj>Calculando la hora en Lima…</span></p>
+        </header>
+
+        <div class="carta-switch" role="group" aria-label="Elige una carta">
+          <button type="button" class="carta-switch__btn" data-carta-btn="blanca" aria-pressed="false">
+            <svg class="ico carta-switch__ico" aria-hidden="true"><use href="#i-sun"></use></svg>
+            <span class="carta-switch__nombre">Carta blanca</span>
+            <span class="carta-switch__hora">10:00 a. m. – 4:00 p. m.</span>
+            <span class="carta-switch__desc">Ceviches, chicharrones, sudados, arroces y criollos</span>
+            <span class="carta-switch__estado" data-carta-estado></span>
+          </button>
+          <button type="button" class="carta-switch__btn" data-carta-btn="general" aria-pressed="false">
+            <svg class="ico carta-switch__ico" aria-hidden="true"><use href="#i-moon"></use></svg>
+            <span class="carta-switch__nombre">Carta general</span>
+            <span class="carta-switch__hora">4:00 p. m. – 12:00 a. m.</span>
+            <span class="carta-switch__desc">Alitas, platos a la carta, pastas y coctelería</span>
+            <span class="carta-switch__estado" data-carta-estado></span>
+          </button>
+        </div>
+        <button type="button" class="carta__volver" data-carta-volver hidden>Volver a la carta de este horario</button>
+
+        <nav class="carta-cats" aria-label="Categorías de la carta">
+          <div class="carta-cats__scroll" data-carta-cats></div>
+        </nav>
+
+        <div class="carta-body" data-carta-body aria-live="polite"></div>
+
+        <p class="carta__aviso">Precios en soles (S/) según las cartas oficiales. La disponibilidad de productos puede variar por sede. No realizamos pedidos ni pagos en línea: consúltanos por WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- ===================== DESTACADOS ===================== -->
+    <section class="destacados" id="destacados" aria-labelledby="dest-titulo">
+      <div class="contenedor">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Para antojarse</p>
+          <h2 id="dest-titulo" class="sec-titulo">Platos que <em>roban miradas.</em></h2>
+        </header>
+
+        <div class="dest-grid">
+          <article class="dest dest--pulpo reveal">
+            <figure class="dest__media"><img src="assets/img/platos/pulpo.webp" alt="Pulpo a la parrilla" loading="lazy" width="167" height="222"></figure>
+            <div class="dest__info">
+              <span class="tag tag--ambar">Especialidad del chef · Show</span>
+              <h3>Pulpo a la parrilla</h3>
+              <p>Parte de la especialidad del chef en la carta general, servido con show.</p>
+              <div class="dest__pie"><strong class="dest__precio">S/ 49.00</strong>
+                <a class="btn btn--wa btn--sm" data-wa="plato" data-wa-nombre="Pulpo a la parrilla" data-wa-carta="Carta general"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Consultar</a></div>
+            </div>
+          </article>
+
+          <article class="dest dest--alitas reveal">
+            <figure class="dest__media"><img src="assets/img/galeria/alitas-cuatro-sabores.webp" alt="Alitas Berrinchoza en cuatro sabores" loading="lazy" width="623" height="761"></figure>
+            <div class="dest__info">
+              <span class="tag tag--cian">Carta general · Alitas</span>
+              <h3>Berrinchoza</h3>
+              <p>20 alas en 4 sabores: BBQ, búfalo picante, broaster, parrillera, acevichada o maracuyá.</p>
+              <div class="dest__pie"><strong class="dest__precio">S/ 56.00</strong>
+                <a class="btn btn--wa btn--sm" data-wa="plato" data-wa-nombre="Alitas Berrinchoza" data-wa-carta="Carta general"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Consultar</a></div>
+            </div>
+          </article>
+
+          <article class="dest dest--tipo reveal">
+            <span class="tag tag--ambar">Especialidad del chef</span>
+            <h3>Cordón bleu<br>de pollo</h3>
+            <p>Pechuga de pollo enrollada con jamón y queso, bañada en salsa madre.</p>
+            <div class="dest__pie"><strong class="dest__precio">S/ 45.00</strong>
+              <a class="btn btn--ghost btn--sm" data-wa="plato" data-wa-nombre="Cordón bleu de pollo" data-wa-carta="Carta general"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Consultar</a></div>
+            <div class="dest__extra">
+              <span>Lomo fino al vino tinto</span><strong>S/ 49.00</strong>
+            </div>
+          </article>
+
+          <article class="dest dest--ceviche reveal">
+            <figure class="dest__media"><img src="assets/img/platos/ceviche.webp" alt="Ceviche simple con camote y choclo" loading="lazy" width="246" height="262"></figure>
+            <div class="dest__info">
+              <span class="tag tag--azul">Carta blanca · Ceviches</span>
+              <h3>Ceviche simple</h3>
+              <div class="dest__pie"><strong class="dest__precio">S/ 28.00</strong>
+                <a class="btn btn--wa btn--sm" data-wa="plato" data-wa-nombre="Ceviche simple" data-wa-carta="Carta blanca"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Consultar</a></div>
+            </div>
+          </article>
+
+          <article class="dest dest--pato reveal">
+            <figure class="dest__media"><img src="assets/img/platos/arroz-con-pato.webp" alt="Arroz con pato" loading="lazy" width="207" height="240"></figure>
+            <div class="dest__info">
+              <span class="tag tag--azul">Carta blanca · Criollos</span>
+              <h3>Arroz con pato</h3>
+              <div class="dest__pie"><strong class="dest__precio">S/ 29.00</strong>
+                <a class="btn btn--wa btn--sm" data-wa="plato" data-wa-nombre="Arroz con pato" data-wa-carta="Carta blanca"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Consultar</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NOSOTROS ===================== -->
+    <section class="nosotros" id="nosotros" aria-labelledby="nos-titulo">
+      <div class="contenedor nosotros__grid">
+        <div class="nosotros__fotos reveal">
+          <figure class="nosotros__f1"><img src="assets/img/galeria/margarita-azul-salon.webp" alt="Mesa del salón de El Berrinche con cóctel azul y letrero luminoso" loading="lazy" width="547" height="792"></figure>
+          <img class="nosotros__logo" src="assets/img/logo/berrinche-logo.webp" alt="Logotipo de El Berrinche: luna con cubiertos y copa" loading="lazy" width="512" height="512">
+        </div>
+        <div class="nosotros__texto reveal">
+          <p class="eyebrow">Nosotros</p>
+          <h2 id="nos-titulo" class="sec-titulo">Del mar al bar,<br><em>bajo la misma luna.</em></h2>
+          <p class="nosotros__lead">El Berrinche es un restaurante de La Esperanza con dos maneras de antojarse.</p>
+          <p>De día manda la carta blanca: ceviches, chicharrones, sudados, arroces y platos criollos norteños como el cabrito o el arroz con pato. Desde las 4 p. m. cambia el ritmo: alitas en seis sabores, platos a la carta, pastas y una barra con cócteles clásicos, de carta y de autor.</p>
+          <ul class="pilares">
+            <li><strong>2</strong><span>cartas, una para cada momento del día</span></li>
+            <li><strong>2</strong><span>sedes en La Esperanza</span></li>
+            <li><strong>6</strong><span>sabores de alitas para elegir</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALERÍA ===================== -->
+    <section class="galeria" id="galeria" aria-labelledby="gal-titulo">
+      <div class="contenedor">
+        <header class="sec-head sec-head--split reveal">
+          <div>
+            <p class="eyebrow">Galería</p>
+            <h2 id="gal-titulo" class="sec-titulo">Se come <em>con los ojos.</em></h2>
+          </div>
+          <p class="sec-lead">Toca una foto para verla en grande.</p>
+        </header>
+        <div class="mosaico">
+          <button type="button" class="mosaico__item m1 reveal" data-lightbox data-caption="Papas fritas con salsa blanca, en el salón"><img src="assets/img/galeria/papas-salsa-blanca.webp" alt="Plato con papas fritas y salsa blanca" loading="lazy" width="571" height="741"><svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg></button>
+          <button type="button" class="mosaico__item m2 reveal" data-lightbox data-caption="Pulpo a la parrilla · Especialidad del chef"><img src="assets/img/platos/pulpo.webp" alt="Pulpo a la parrilla" loading="lazy" width="167" height="222"><svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg></button>
+          <button type="button" class="mosaico__item m3 reveal" data-lightbox data-caption="Cócteles de carta"><img src="assets/img/platos/cocteles-de-carta.webp" alt="Cócteles de colores sobre la barra" loading="lazy" width="250" height="294"><svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg></button>
+          <button type="button" class="mosaico__item m4 reveal" data-lightbox data-caption="Alitas en cuatro sabores"><img src="assets/img/galeria/alitas-cuatro-sabores.webp" alt="Alitas en cuatro sabores con papas fritas" loading="lazy" width="623" height="761"><svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg></button>
+          <button type="button" class="mosaico__item m5 reveal" data-lightbox data-caption="Directo a la vena · Cóctel de autor"><img src="assets/img/platos/directo-a-la-vena.webp" alt="Cóctel Directo a la vena servido en bolsa de suero" loading="lazy" width="192" height="223"><svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg></button>
+          <button type="button" class="mosaico__item m6 reveal" data-lightbox data-caption="Cabrito a la norteña"><img src="assets/img/platos/cabrito.webp" alt="Cabrito a la norteña con frejoles, arroz y yuca" loading="lazy" width="240" height="230"><svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg></button>
+          <button type="button" class="mosaico__item m7 reveal" data-lightbox data-caption="Chicharrón mixto"><img src="assets/img/platos/chicharron-mixto.webp" alt="Chicharrón mixto con patacones y sarsa" loading="lazy" width="250" height="246"><svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SEDES ===================== -->
+    <section class="sedes" id="sedes" aria-labelledby="sedes-titulo">
+      <div class="contenedor">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Nuestras sedes</p>
+          <h2 id="sedes-titulo" class="sec-titulo">Dos sedes, el mismo sabor.<br><em>¡Te esperamos!</em></h2>
+        </header>
+
+        <div class="sedes__layout">
+          <div class="sedes__tabs" role="tablist" aria-label="Elige una sede">
+            <button type="button" role="tab" id="tab-sede-natividad" class="sede-tab" data-sede-tab="natividad" aria-controls="panel-sede" aria-selected="true">
+              <span class="sede-tab__num">01</span><span class="sede-tab__nom">Natividad</span><span class="sede-tab__ref">Frente al Mass</span>
+            </button>
+            <button type="button" role="tab" id="tab-sede-la-esperanza" class="sede-tab" data-sede-tab="la-esperanza" aria-controls="panel-sede" aria-selected="false" tabindex="-1">
+              <span class="sede-tab__num">02</span><span class="sede-tab__nom">La Esperanza</span><span class="sede-tab__ref">Arévalo · Mercado Acomimar</span>
+            </button>
+          </div>
+
+          <div class="sede-panel" id="panel-sede" role="tabpanel" data-sede-panel tabindex="0">
+            <div class="sede-panel__mapa" aria-hidden="true">
+              <span class="sede-panel__pin"><svg class="ico"><use href="#i-pin"></use></svg></span>
+              <span class="sede-panel__big" data-sede="numero">01</span>
+            </div>
+            <div class="sede-panel__info">
+              <p class="sede-panel__eyebrow">Sede</p>
+              <h3 class="sede-panel__nombre" data-sede="nombre">Natividad</h3>
+              <dl class="sede-panel__datos">
+                <div><dt>Dirección</dt><dd data-sede="direccion"></dd></div>
+                <div><dt>Referencia</dt><dd data-sede="referencia"></dd></div>
+                <div><dt>Zona</dt><dd data-sede="zona"></dd></div>
+              </dl>
+              <div class="sede-panel__cta">
+                <a class="btn btn--primario" data-sede="mapa" href="https://maps.app.goo.gl/nhwBdEwY6krQj1zv5" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-route"></use></svg>Cómo llegar</a>
+                <a class="btn btn--wa" data-sede="wa" data-wa="sede"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Consultar por WhatsApp</a>
+              </div>
+              <p class="sede-panel__nota">Horarios, promociones y disponibilidad pueden variar entre sedes. Confírmalos por WhatsApp.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REDES ===================== -->
+    <section class="redes" id="redes" aria-labelledby="redes-titulo">
+      <div class="contenedor">
+        <header class="sec-head sec-head--split reveal">
+          <div>
+            <p class="eyebrow">Síguenos</p>
+            <h2 id="redes-titulo" class="sec-titulo">El antojo <em>también se comparte.</em></h2>
+          </div>
+          <p class="sec-lead">Novedades, platos y lo que pasa en la barra, en nuestras redes oficiales.</p>
+        </header>
+        <div class="redes__grid">
+          <a class="red red--ig reveal" data-red="instagram">
+            <svg class="ico red__ico" aria-hidden="true"><use href="#i-instagram"></use></svg>
+            <span class="red__nombre">Instagram</span><span class="red__user">@berrinche.restaurant</span>
+            <svg class="ico red__flecha" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+          <a class="red red--tt reveal" data-red="tiktok">
+            <svg class="ico red__ico" aria-hidden="true"><use href="#i-tiktok"></use></svg>
+            <span class="red__nombre">TikTok</span><span class="red__user">@berrinche.restaurante</span>
+            <svg class="ico red__flecha" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+          <a class="red red--fb reveal" data-red="facebook">
+            <svg class="ico red__ico" aria-hidden="true"><use href="#i-facebook"></use></svg>
+            <span class="red__nombre">Facebook</span><span class="red__user">Berrinche</span>
+            <svg class="ico red__flecha" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA FINAL ===================== -->
+    <section class="cta-final" id="contacto" aria-labelledby="cta-titulo">
+      <div class="cta-final__bg" aria-hidden="true"><img src="assets/img/galeria/papas-salsa-blanca.webp" alt="" loading="lazy" width="571" height="741"></div>
+      <div class="contenedor cta-final__in reveal">
+        <p class="eyebrow">Contacto</p>
+        <h2 id="cta-titulo" class="cta-final__titulo">¿Ya se te <em>antojó?</em><span>¡No te quedes con las ganas!</span></h2>
+        <p class="cta-final__txt">Escríbenos para consultar un plato, una promoción o cómo llegar a cualquiera de nuestras dos sedes.</p>
+        <a class="btn btn--wa btn--xl" data-wa="general"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Escríbenos por WhatsApp</a>
+        <p class="cta-final__num">WhatsApp <span data-wa-visible>981 157 142</span></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="contenedor footer__grid">
+      <div class="footer__marca">
+        <img src="assets/img/logo/berrinche-logo.webp" alt="El Berrinche Restaurante" width="88" height="88" loading="lazy">
+        <p><strong>El Berrinche Restaurante</strong><br>La Esperanza, Trujillo · La Libertad, Perú</p>
+        <div class="footer__redes">
+          <a data-red="instagram" aria-label="Instagram"><svg class="ico"><use href="#i-instagram"></use></svg></a>
+          <a data-red="facebook" aria-label="Facebook"><svg class="ico"><use href="#i-facebook"></use></svg></a>
+          <a data-red="tiktok" aria-label="TikTok"><svg class="ico"><use href="#i-tiktok"></use></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer__h">Sedes</h3>
+        <p><strong>01 · Natividad</strong><br>Natividad 101 con Av. Egipto, frente al Mass.<br><a href="https://maps.app.goo.gl/nhwBdEwY6krQj1zv5" target="_blank" rel="noopener">Ver en Google Maps</a></p>
+        <p><strong>02 · La Esperanza</strong><br>Arévalo, entre La Cahuide y Mercado Acomimar.<br><a href="https://maps.app.goo.gl/HLvYiNMPYcGGayMP9" target="_blank" rel="noopener">Ver en Google Maps</a></p>
+      </div>
+      <div>
+        <h3 class="footer__h">Horarios de carta</h3>
+        <p><strong>Carta blanca</strong><br>10:00 a. m. – 4:00 p. m.</p>
+        <p><strong>Carta general</strong><br>4:00 p. m. – 10:00 a. m.</p>
+        <h3 class="footer__h">WhatsApp</h3>
+        <p><a data-wa="general"><span data-wa-visible>981 157 142</span></a></p>
+      </div>
+      <nav aria-label="Enlaces del pie de página">
+        <h3 class="footer__h">Explora</h3>
+        <ul class="footer__links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#promociones">Promociones</a></li>
+          <li><a href="#carta">Nuestra carta</a></li>
+          <li><a href="#sedes">Nuestras sedes</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="contenedor footer__base">
+      <p>© <span data-anio>2026</span> El Berrinche Restaurante. Todos los derechos reservados.</p>
+      <p>Precios referenciales según carta. Sin reservas ni pagos en línea.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a class="wa-flotante" data-wa="general" aria-label="Escríbenos por WhatsApp">
+    <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+    <span class="wa-flotante__txt">¿Te antojaste?</span>
+  </a>
+
+  <!-- Lightbox -->
+  <dialog id="lightbox" class="lightbox" aria-label="Foto ampliada">
+    <figure><img src="data:," alt=""><figcaption></figcaption></figure>
+    <button type="button" class="lightbox__btn lightbox__cerrar" data-lb-cerrar aria-label="Cerrar"><svg class="ico"><use href="#i-close"></use></svg></button>
+    <button type="button" class="lightbox__btn lightbox__prev" data-lb-prev aria-label="Foto anterior"><svg class="ico"><use href="#i-chev"></use></svg></button>
+    <button type="button" class="lightbox__btn lightbox__next" data-lb-next aria-label="Foto siguiente"><svg class="ico" style="transform:scaleX(-1)"><use href="#i-chev"></use></svg></button>
+  </dialog>
+
+  <script src="js/data/config.js" defer></script>
+  <script src="js/data/cartas.js" defer></script>
+  <script src="js/horarios.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/carta.js" defer></script>
+  <script src="js/sedes.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

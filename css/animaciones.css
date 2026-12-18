@@ -1,0 +1,89 @@
+/* =========================================================
+   EL BERRINCHE · Animaciones y microinteracciones
+   Solo transform/opacity para mantener el rendimiento.
+   Todo se desactiva con prefers-reduced-motion.
+   ========================================================= */
+
+@keyframes girar { to { transform: rotate(360deg); } }
+@keyframes marquesina { to { transform: translateX(-50%); } }
+@keyframes latido {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, .55); }
+  70% { box-shadow: 0 0 0 9px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+@keyframes onda {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, .45); }
+  60%, 100% { box-shadow: 0 0 0 18px rgba(37, 211, 102, 0); }
+}
+@keyframes pin {
+  0%, 100% { transform: translate(-50%, -100%); }
+  50% { transform: translate(-50%, -116%); }
+}
+@keyframes entrar {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes subirLinea {
+  from { opacity: 0; transform: translateY(60%) skewY(4deg); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes fotoEntra {
+  from { opacity: 0; transform: translateY(40px) rotate(0deg) scale(.94); }
+  to { opacity: 1; transform: translate(var(--px, 0), var(--py, 0)) rotate(var(--rot, 0deg)); }
+}
+@keyframes cambio {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- Entrada del hero ---------- */
+.hero__lugar { animation: entrar .8s var(--ease) both .1s; }
+.hero__linea { animation: subirLinea 1s var(--ease) both; }
+.hero__linea:nth-child(1) { animation-delay: .15s; }
+.hero__linea:nth-child(2) { animation-delay: .27s; }
+.hero__linea:nth-child(3) { animation-delay: .39s; }
+.hero__desc { animation: entrar .9s var(--ease) both .55s; }
+.hero__cta { animation: entrar .9s var(--ease) both .68s; }
+.hero__hoy { animation: entrar .9s var(--ease) both .8s; }
+.foto--a { animation: fotoEntra 1.2s var(--ease) both .25s; }
+.foto--b { animation: fotoEntra 1.2s var(--ease) both .45s; }
+.foto--c { animation: fotoEntra 1.2s var(--ease) both .6s; }
+.sello { animation: entrar 1s var(--ease) both .9s; }
+/* Después de entrar, el movimiento de profundidad usa transition */
+.foto { animation-fill-mode: backwards; }
+
+/* ---------- Reveal on scroll ---------- */
+.reveal { opacity: 0; transform: translateY(34px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
+.reveal.is-visible { opacity: 1; transform: none; }
+.promos__grid .reveal:nth-child(2), .dest-grid .reveal:nth-child(2), .redes__grid .reveal:nth-child(2) { transition-delay: .08s; }
+.promos__grid .reveal:nth-child(3), .dest-grid .reveal:nth-child(3), .redes__grid .reveal:nth-child(3) { transition-delay: .16s; }
+.promos__grid .reveal:nth-child(4), .dest-grid .reveal:nth-child(4) { transition-delay: .24s; }
+.dest-grid .reveal:nth-child(5) { transition-delay: .3s; }
+.mosaico .reveal:nth-child(even) { transition-delay: .1s; }
+
+/* ---------- Cambio de carta / categoría ---------- */
+.carta-body.is-entering .cat { animation: cambio .55s var(--ease) both; }
+.carta-body.is-entering .cat:nth-child(2) { animation-delay: .05s; }
+.carta-body.is-entering .cat:nth-child(3) { animation-delay: .1s; }
+.carta-body.is-entering .cat:nth-child(n+4) { animation-delay: .14s; }
+
+/* ---------- Cambio de sede ---------- */
+.sede-panel.is-swap .sede-panel__info > *,
+.sede-panel.is-swap .sede-panel__big { animation: cambio .6s var(--ease) both; }
+.sede-panel.is-swap .sede-panel__info > :nth-child(2) { animation-delay: .05s; }
+.sede-panel.is-swap .sede-panel__info > :nth-child(3) { animation-delay: .1s; }
+.sede-panel.is-swap .sede-panel__info > :nth-child(n+4) { animation-delay: .15s; }
+
+/* ---------- Movimiento reducido ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0s !important;
+    transition-duration: .001ms !important;
+    transition-delay: 0s !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .marquee__track, .hero__luna img, .sello svg:first-child, .nosotros__logo { animation: none !important; }
+}
