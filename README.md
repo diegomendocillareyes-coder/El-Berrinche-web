@@ -157,11 +157,3 @@ Actualiza también `telephone` en los datos estructurados del `<head>` de `index
 - Antes de publicar en un dominio, cambia las rutas de `og:image` por la URL absoluta
   (por ejemplo `https://tudominio.pe/assets/img/logo/og-image.jpg`).
 
-## Datos por confirmar con el restaurante
-
-- **Número de WhatsApp:** la página usa el 981 157 142 indicado en el encargo; las cartas impresas
-  muestran el 923 095 096.
-- **Dirección de la sede La Esperanza:** se tomó la referencia impresa en la carta blanca
-  ("Arévalo, entre La Cahuide y Mercado Acomimar").
-- **Happy Hour 2x30:** la carta no indica qué bebidas ni qué horario incluye.
-- Horarios, promociones y disponibilidad de cada sede.
